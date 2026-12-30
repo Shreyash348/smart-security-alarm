@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.token.email_verified == true && auth.uid === $uid",
+        ".write": "auth != null && auth.token.email_verified == true && auth.uid === $uid"
+      }
+    }
+  }
+}

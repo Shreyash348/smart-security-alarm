@@ -1,0 +1,18 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_nav_home"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_roadmap"
+        android:icon="@drawable/ic_nav_zones"
+        android:title="Roadmap" />
+    <item
+        android:id="@+id/nav_events"
+        android:icon="@drawable/ic_nav_events"
+        android:title="Events" />
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/ic_nav_settings"
+        android:title="Settings" />
+</menu>

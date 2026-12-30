@@ -1,0 +1,26 @@
+<resources>
+    <color name="screen_background">#101722</color>
+    <color name="screen_background_end">#131D2A</color>
+    <color name="surface">#192535</color>
+    <color name="surface_subtle">#223145</color>
+    <color name="surface_tint">#1D2A3B</color>
+    <color name="text_primary">#F2F6FC</color>
+    <color name="text_secondary">#B4C0D0</color>
+    <color name="text_muted">#8595A9</color>
+    <color name="accent_blue">#78A9FF</color>
+    <color name="accent_blue_dark">#4A7FE0</color>
+    <color name="safe_green">#62D6A4</color>
+    <color name="safe_green_tint">#173A32</color>
+    <color name="alert_red">#FF818B</color>
+    <color name="alert_red_tint">#42252F</color>
+    <color name="alert_border">#70414D</color>
+    <color name="border_subtle">#304054</color>
+    <color name="camera_background">#11161B</color>
+    <color name="hero_start">#132E55</color>
+    <color name="hero_end">#145765</color>
+    <color name="hero_text">#FFFFFF</color>
+    <color name="hero_muted">#C5DCF6</color>
+    <color name="button_label">#102035</color>
+    <color name="beacon_online">#56E3A7</color>
+    <color name="beacon_offline">#F4A8B1</color>
+</resources>

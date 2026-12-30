@@ -1,0 +1,15 @@
+Security Alarm third-party model notices
+
+Object detection model:
+  YOLO11n, trained on the COCO dataset
+  Model source: https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n.pt
+  Exported model: app/src/main/assets/yolo11n.onnx
+  Test image: app/src/androidTest/assets/yolo-multiple-people.jpg
+  Ultralytics YOLO11 is licensed under GNU AGPL-3.0.
+  License text: https://www.gnu.org/licenses/agpl-3.0.html
+  Ultralytics licensing information: https://www.ultralytics.com/license
+
+The YOLO11 model is distributed under AGPL-3.0. Before distributing this app,
+review and comply with that license or obtain an appropriate Ultralytics
+Enterprise license. The ONNX Runtime Android dependency is distributed under
+the MIT License.
