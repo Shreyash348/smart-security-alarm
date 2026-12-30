@@ -27,6 +27,37 @@ ESP32, C++ (Arduino IDE), Android Studio, Java, Firebase (Auth, Realtime Databas
 
 - Demonstrated working hardware prototype; see APP_PROJECT_REPORT.md for architecture, wiring and current-status notes.
 
+## Project Details
+
+| Field | Details |
+|---|---|
+| Project type | Applied Physics Team Project + Self-built Android App |
+| Platform | Android |
+| Language | Java (12 files) |
+| Package | `com.example.securityalarm` |
+| Min SDK / Target SDK / Compile SDK | 24 / 34 / — |
+| Permissions | INTERNET, FOREGROUND_SERVICE, POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED, VIBRATE |
+
+## Key Screens / Activities
+
+- Login (Firebase Auth)
+- Main dashboard - live device / sensor status
+- Event & alert screens with notifications
+- Armed-only background monitoring service + boot receiver
+
+## Highlights
+
+- ESP32 + laser (KY-008) + LDR: beam-break triggers buzzer/LED locally, no internet needed
+- Android app built by me (Java/Firebase) as the companion controller
+- Honest status: Firebase in the firmware sketch is disabled (FIREBASE_ENABLED=false) - local alarm works offline, end-to-end push alerts not yet verified (see APP_PROJECT_REPORT.md)
+
+## Screenshots & Activity Pages
+
+![Activity page 1](docs/screenshots/screen-1.png)
+
+Activity-page screenshot(s) from running the app on an emulator.
+
+
 ## Author
 **Shreyash Patil** - Android Developer (Java / Kotlin), B.E. Information Technology student.
 GitHub: [@Shreyash348](https://github.com/Shreyash348) - Email: patilshreyash0701@gmail.com
